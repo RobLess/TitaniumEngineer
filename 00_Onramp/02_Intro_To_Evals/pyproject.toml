@@ -1,0 +1,16 @@
+[project]
+name = "intro-to-evals"
+version = "0.1.0"
+description = "Pre-session demo: 4 flavors of LLM-as-judge on a toy task"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "litellm==1.83.5",
+    "pandas>=2.2",
+    "python-dotenv>=1.0",
+    "jupyter>=1.1",
+    "ipywidgets>=8.1",
+]
+
+[tool.uv]
+package = false
