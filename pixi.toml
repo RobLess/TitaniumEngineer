@@ -1,0 +1,17 @@
+[workspace]
+name = "accenture-ai-bootcamp"
+version = "0.1.0"
+description = "Accenture AI Bootcamp — Day 1–5 curriculum"
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-arm64", "osx-64", "win-64"]
+
+[dependencies]
+python = "3.11.*"
+uv = ">=0.4.0"
+
+[tasks]
+setup = "uv venv && uv sync"
+notebook = "uv run jupyter lab"
+marimo = "uv run marimo edit"
+demo = "uv run streamlit run 01_Demo_Day/app.py --server.address=0.0.0.0"
+capstone = "uv run streamlit run 08_Capstone_Deep_Agent/app.py --server.address=0.0.0.0"
